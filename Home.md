@@ -15,7 +15,7 @@ Dimensions are attributes of your data. For example, the dimension City indicate
 
 Metrics are quantitative measurements. The metric Sessions is the total number of sessions. The metric Pages/Session is the average number of pages viewed per session.
 
-There are 3 types of reports: Explorer, Flat Table, Map Overlay, or Funnel:
+There are 4 types of reports: Explorer, Flat Table, Map Overlay, and Funnel:
 
 * Explorer: This is a standard analytics report. Includes a line graph and a data table with dynamic elements like a search/sort option and secondary dimensions.
 * Flat Table: A static, sortable table that displays data in rows.
